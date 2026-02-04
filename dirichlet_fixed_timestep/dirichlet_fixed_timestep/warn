@@ -1,5 +1,4 @@
 ./../../ghigo/src/mydiffusion.h:49: warning: obsolete optional/named arguments syntax
-./../LS_curvature.h:14: warning: obsolete optional/named arguments syntax
 ./../LS_reinit.h:273: warning: obsolete optional/named arguments syntax
 ./../LS_advection.h:37: warning: obsolete optional/named arguments syntax
 ./../LS_recons.h:241: warning: obsolete optional/named arguments syntax

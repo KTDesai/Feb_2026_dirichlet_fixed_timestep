@@ -1,8 +1,8 @@
 
-# Quadtree, 400 steps, 2294.14 CPU, 48.02 real, 8.53e+03 points.step/s, 32 var
+# Quadtree, 400 steps, 2273.55 CPU, 47.61 real, 8.6e+03 points.step/s, 32 var
 
-# Quadtree, 400 steps, 2408.64 CPU, 50.31 real, 2.42e+04 points.step/s, 32 var
+# Quadtree, 400 steps, 2411.6 CPU, 50.37 real, 2.41e+04 points.step/s, 32 var
 
-# Quadtree, 400 steps, 3018.7 CPU, 64.78 real, 6.15e+04 points.step/s, 32 var
+# Quadtree, 400 steps, 3062.89 CPU, 65.69 real, 6.06e+04 points.step/s, 32 var
 
-# Quadtree, 400 steps, 4614.77 CPU, 105.7 real, 1.37e+05 points.step/s, 32 var
+# Quadtree, 400 steps, 4690.77 CPU, 107 real, 1.35e+05 points.step/s, 32 var
