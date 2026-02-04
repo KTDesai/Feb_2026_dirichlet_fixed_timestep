@@ -69,7 +69,19 @@ Previous state of cs is saved into csm1
   boundary ({dist});
   restriction({dist});
 
-  LS_reinit(dist, it_max = itredist);
+  LS_reinit(dist = dist, dt = 0.5 * L0/(1 << grid->maxdepth), it_max = itredist);
+
+//  LS_reinit((struct LS_reinit){
+//   .dist   = dist,
+//   .dt     = dt,
+//   .it_max = itredist
+// });
+
+  // LS_reinit((struct LSreinit){
+  //   .dist = dist,
+  //   .it_max = itredist
+  // });
+  
 
 /**
 We remove the overshoots that we might create with reinitialization.
