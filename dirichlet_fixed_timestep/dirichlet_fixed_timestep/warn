@@ -1,7 +1,0 @@
-./../../ghigo/src/mydiffusion.h:49: warning: obsolete optional/named arguments syntax
-./../LS_reinit.h:273: warning: obsolete optional/named arguments syntax
-./../LS_advection.h:37: warning: obsolete optional/named arguments syntax
-./../LS_recons.h:241: warning: obsolete optional/named arguments syntax
-./../LS_speed.h:32: warning: obsolete optional/named arguments syntax
-./../LS_speed.h: In function ‘stability’:
-./../LS_speed.h:131:52: warning: variable ‘dtmax’ set but not used [-Wunused-but-set-variable]
