@@ -1,0 +1,21 @@
+emerged_NS.h.tags:	\
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/quadtree.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/tree.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/mempool.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/memindex/virtual.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/layers.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/foreach_cell.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/neighbors.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/variables.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/tree-common.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/tree-mpi.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/balance.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/multigrid-common.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/variables.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/cartesian-common.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/events.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/fpe.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/grid/stencils.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/khash.h \
+	/home/nvanzetto/Basilisk_Feb_2026/basilisk/src/common.h \
+
